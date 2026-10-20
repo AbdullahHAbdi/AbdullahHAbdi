@@ -4,7 +4,7 @@
 
 ## Objective
 
-Cloud and network engineering professional with practical experience deploying and managing cloud resources in Azure, working in Linux environments, and applying core networking concepts.
+DevOps professional with practical experience deploying and managing cloud resources in Azure and AWS, working in Linux environments, and applying core networking concepts.
 
 ## Languages and Tools
 <a href="https://azure.microsoft.com/">
