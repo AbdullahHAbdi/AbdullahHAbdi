@@ -22,6 +22,7 @@ DevOps professional with practical experience deploying and managing cloud resou
   <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="42" alt="Bash" title="Bash" /></a>
   <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42" alt="Python" title="Python" /></a>
 </p>
+
 ## Certifications
 <div>
   <a href="https://learn.microsoft.com/en-us/users/abdullahhusseinabdi-2855/credentials/a3f5e22806bd4be4">
